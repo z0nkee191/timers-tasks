@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Завдання: setInterval та setTimeout</title>
+</head>
+<body>
+  <h1>Завдання на таймери (setInterval / setTimeout)</h1>
+
+  <!-- Завдання 1 -->
+  <section id="task1">
+    <h2>Завдання 1: Таймер інтервалу</h2>
+    <button id="task1-start" type="button">Запустити таймер</button>
+    <ul id="task1-output"></ul>
+  </section>
+
+  <hr>
+
+  <!-- Завдання 2 -->
+  <section id="task2">
+    <h2>Завдання 2: Анімація елементів</h2>
+    <button id="task2-toggle" type="button">Запустити анімацію</button>
+    <div id="anim-el-1">Елемент 1 (змінює розмір тексту)</div>
+    <div id="anim-el-2">Елемент 2 (змінює положення)</div>
+    <div id="anim-el-3">Елемент 3 (змінює колір)</div>
+  </section>
+
+  <hr>
+
+  <!-- Завдання 3 -->
+  <section id="task3">
+    <h2>Завдання 3: Інтерактивна гра</h2>
+    <p>Натискайте на активну кнопку <strong>[НАТИСНИ!]</strong>, поки не вийде час.</p>
+    <p>
+      Залишилось часу: <span id="game-time">10</span> сек. |
+      Очки: <span id="game-score">0</span> |
+      Кількість натисків: <span id="game-clicks">0</span>
+    </p>
+    <button id="game-start" type="button">Почати гру</button>
+    <div id="game-board">
+      <button class="game-target" type="button" disabled>Ціль 1</button>
+      <button class="game-target" type="button" disabled>Ціль 2</button>
+      <button class="game-target" type="button" disabled>Ціль 3</button>
+      <button class="game-target" type="button" disabled>Ціль 4</button>
+    </div>
+    <p id="game-status"></p>
+  </section>
+
+  <hr>
+
+  <!-- Завдання 4 -->
+  <section id="task4">
+    <h2>Завдання 4: Контроль часу</h2>
+    <label for="task4-seconds">Введіть час (у секундах):</label>
+    <input id="task4-seconds" type="number" min="1" step="1" placeholder="Наприклад, 5">
+    <button id="task4-start" type="button">Запустити</button>
+    <p id="task4-output"></p>
+  </section>
+
+  <script src="main.js"></script>
+</body>
+</html>
